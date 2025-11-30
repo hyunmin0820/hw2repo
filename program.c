@@ -1,14 +1,14 @@
 #include <stdio.h>
 
-int sum(int n)
+int sum(int a, int b)
 {
-  if (n == 0) return 0;
-  return n + sum(n-1);
+  return a + b;
 }
 
 int main()
 {
   printf("Hello world!\n");
-  printf("%d\n", fib(5));
+  printf("%d\n", sum(2, 3));
   return 0;
 }
+
